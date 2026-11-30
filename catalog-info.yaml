@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  annotations:
+    github.com/project-slug: casasoftch/laminas-mail
+  name: laminas-mail
+  description: Casasoft fork of laminas-mail, a PHP library to compose and send text and MIME email messages.
+  links:
+    - url: https://github.com/casasoftch/laminas-mail
+      title: GitHub Repo
+      icon: github
+spec:
+  type: library
+  lifecycle: production
+  owner: casa-seals
